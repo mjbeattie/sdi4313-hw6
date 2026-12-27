@@ -28,3 +28,8 @@ uv run python -m ipykernel install \
     --user \
     --name="sdi4313-hw6" \
     --display-name="Python (sdi4313-hw6)"
+
+# Auto-activate uv virtual environment in new interactive shells
+if ! grep -q "source .*/.venv/bin/activate" ~/.bashrc; then
+  echo 'source /workspaces/sdi4313-hw6/.venv/bin/activate' >> ~/.bashrc
+fi
