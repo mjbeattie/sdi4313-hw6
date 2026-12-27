@@ -19,5 +19,5 @@ uv run pip check
 echo "Registering the Jupyter kernel..."
 uv run python -m ipykernel install \
     --user \
-    --name="sdi4313-hw5" \
-    --display-name="Python (sdi4313-hw5)"
+    --name="sdi4313-hw6" \
+    --display-name="Python (sdi4313-hw6)"
