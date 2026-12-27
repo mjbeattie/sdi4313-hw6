@@ -5,6 +5,9 @@ This repository contains the files for the instruction and assignment for _Lesso
 For this assignment, you will answer questions and run code in a notebook called _sdi4313_hw6_yourname.ipynb_,
 which is located in the _src_ directory of this repository.
 
+If you create a codespace from this repository, it will install _sqlite3 cli_, the command line interface for
+SQLite.
+
 All of your answers should go into the markdown answer blocks in the notebook. At the top, replace /<your name here/>
 with your name. Once you've completed the notebook, save it to your repository. Replace _yourname_ with your last name
 in the file name. Download the completed notebook and save it to a readable PDF file. Upload your PDF file into the
