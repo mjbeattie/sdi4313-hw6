@@ -1,8 +1,8 @@
-# SDI4313 Homework 5 - Data Cleaning
+# SDI4313 Homework 6 - Relational Databases
 ## University of Oklahoma
 
-This repository contains the files for the instruction and assignment for _Lesson 5: Data Cleaning_.
-For this assignment, you will answer questions and run code in a notebook called _sdi4313_hw5_yourname.ipynb_,
+This repository contains the files for the instruction and assignment for _Lesson 6: Relational Databases_.
+For this assignment, you will answer questions and run code in a notebook called _sdi4313_hw6_yourname.ipynb_,
 which is located in the _src_ directory of this repository.
 
 All of your answers should go into the markdown answer blocks in the notebook. At the top, replace /<your name here/>
