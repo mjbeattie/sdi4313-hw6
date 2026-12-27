@@ -21,3 +21,10 @@ uv run python -m ipykernel install \
     --user \
     --name="sdi4313-hw6" \
     --display-name="Python (sdi4313-hw6)"
+
+echo "Installing sqlite3 CLI..."
+if ! command -v sqlite3 >/dev/null 2>&1; then
+    sudo rm -f /etc/apt/sources.list.d/yarn.list
+    sudo apt-get update && sudo apt-get install -y sqlite3
+fi
+sqlite3 --version
